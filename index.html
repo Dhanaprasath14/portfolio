@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Premium Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="cursor-follower"></div>
+
+  <header class="glass-header">
+    <nav>
+      <div class="logo">PORTFOLIO</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1 class="fade-in-up">I'm <span class="gradient-text">Dhanaprasath B</span></h1>
+        <div class="hero-actions fade-in-up delay-2">
+          <a href="#projects" class="btn primary-btn">View Work</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in-up delay-3">
+        <div class="profile-frame">
+          <img src="/profile.jpg" alt="Profile Picture" class="profile-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Motivated tech enthusiast with solid intermediate skills in Python, C#, and HTML, along with a good
+              understanding of AI/ML fundamentals. I am passionate about building real-world applications, learning
+              advanced technologies, and developing my career as a software developer. I adapt quickly, work well in
+              teams, and enjoy continuous learning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section dark-bg">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-slider">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-image" style="background-image: url('/project-hostel.png');"></div>
+            <div class="project-info">
+              <h3>Hostel Management System</h3>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-image" style="background-image: url('/project-dollar.png');"></div>
+            <div class="project-info">
+              <h3>Dollar Price Prediction</h3>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-image" style="background-image: url('/project-portfolio.png');"></div>
+            <div class="project-info">
+              <h3>Portfolio Website</h3>
+            </div>
+          </article>
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-image" style="background-image: url('/project-car-price.png');"></div>
+            <div class="project-info">
+              <h3>Car Price Prediction</h3>
+            </div>
+          </article>
+          <!-- Project 5 -->
+          <article class="project-card">
+            <div class="project-image" style="background-image: url('/project-numberplate.png');"></div>
+            <div class="project-info">
+              <h3>Car Numberplate Detection</h3>
+            </div>
+          </article>
+          <!-- Project 6 -->
+          <article class="project-card">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Travel Planner</h3>
+            </div>
+          </article>
+          <!-- Project 7 -->
+          <article class="project-card">
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>E-Commerce Website</h3>
+            </div>
+          </article>
+        </div>
+        <div class="more-projects-text">
+          <p>+ More Projects</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="certificates-slider">
+          <div class="certificate-item" data-src="/cert-nano-banana.jpg">
+            <img src="/cert-nano-banana.jpg" alt="Nano Banana Certificate" class="cert-thumb">
+            <h3>Image Magic with Gemini</h3>
+            <p>Analytics Vidhya</p>
+          </div>
+          <div class="certificate-item" data-src="/cert-vibe-coding.jpg">
+            <img src="/cert-vibe-coding.jpg" alt="Vibe Coding Certificate" class="cert-thumb">
+            <h3>Vibe Coding with Replit</h3>
+            <p>Analytics Vidhya</p>
+          </div>
+          <div class="certificate-item" data-src="/cert-frontend-html.jpg">
+            <img src="/cert-frontend-html.jpg" alt="HTML Certificate" class="cert-thumb">
+            <h3>Front End Development</h3>
+            <p>Great Learning</p>
+          </div>
+          <div class="certificate-item" data-src="/cert-microsoft-copilot.jpg">
+            <img src="/cert-microsoft-copilot.jpg" alt="Copilot Certificate" class="cert-thumb">
+            <h3>Microsoft Copilot</h3>
+            <p>Skill Nation</p>
+          </div>
+          <div class="certificate-item" data-src="/cert-iot.jpg">
+            <img src="/cert-iot.jpg" alt="IoT Certificate" class="cert-thumb">
+            <h3>Internet of Things</h3>
+            <p>PSG College</p>
+          </div>
+          <div class="certificate-item" data-src="/cert-flutter.jpg">
+            <img src="/cert-flutter.jpg" alt="Flutter Certificate" class="cert-thumb">
+            <h3>Flutter Bootcamp</h3>
+            <p>LetsUpgrade</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+      <span class="close-lightbox">&times;</span>
+      <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <section id="resume" class="section dark-bg">
+      <div class="container">
+        <h2 class="section-title">Resume</h2>
+        <div class="resume-container">
+          <div class="resume-preview-card" data-resume="/resume.jpg">
+            <img src="/resume.jpg" alt="Resume" class="resume-img">
+            <div class="resume-overlay">
+              <span class="view-icon">👁️</span>
+              <p>Click to view full resume</p>
+            </div>
+          </div>
+          <a href="/resume.jpg" download="Dhanaprasath_B_Resume.jpg" class="btn primary-btn download-btn">Download
+            Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-simple">
+          <div class="contact-item">
+            <h3>Name</h3>
+            <p>Dhanaprasath B</p>
+          </div>
+          <div class="contact-item">
+            <h3>Phone</h3>
+            <p><a href="tel:+916374257267">+91 6374257267</a></p>
+          </div>
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p><a href="mailto:Dhanaprasath70@gmail.com">Dhanaprasath70@gmail.com</a></p>
+          </div>
+          <div class="contact-item">
+            <h3>LinkedIn</h3>
+            <p><a href="https://www.linkedin.com/in/dhanaprasath14" target="_blank"
+                rel="noopener noreferrer">linkedin.com/in/dhanaprasath14</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>created by Dhanaprasath</p>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
